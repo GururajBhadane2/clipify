@@ -23,6 +23,7 @@ export const DEFAULT_SESSION = {
   userAgent: null,
 };
 
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
 export async function getServerSession(): Promise<any> {
   try {
     const session = await auth.api.getSession({ headers: await headers() });
