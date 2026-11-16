@@ -335,11 +335,12 @@ def get_video_transcript(
         return _get_transcript_with_whisper(video_path, runtime_config)
     if provider == "youtube_captions":
         if not source_url:
-            raise ValueError(
-                "youtube_captions provider requires a YouTube URL. "
-                "Pass source_url to get_video_transcript()."
-            )
-        return _get_transcript_with_youtube_captions(source_url)
+            return _get_transcript_with_whisper(video_path, runtime_config)
+        try:
+            return _get_transcript_with_youtube_captions(source_url)
+        except Exception as exc:
+            logger.warning("YouTube caption extraction failed: %s. Falling back to Whisper...", exc)
+            return _get_transcript_with_whisper(video_path, runtime_config)
     return _get_transcript_with_assemblyai(video_path, speech_model, runtime_config)
 
 
