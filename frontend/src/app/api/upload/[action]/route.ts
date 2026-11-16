@@ -1,6 +1,5 @@
-import { headers } from "next/headers";
 import { NextResponse } from "next/server";
-import { auth } from "@/lib/auth";
+import { getServerSession } from "@/server/session";
 import { buildBackendAuthHeaders } from "@/lib/backend-auth";
 import { backendTraceHeaders } from "@/server/backend-api";
 
@@ -9,7 +8,7 @@ export async function POST(request: Request, context: { params: Promise<{ action
   if (action !== "complete" && action !== "abort" && action !== "parts") {
     return NextResponse.json({ error: "Not found" }, { status: 404 });
   }
-  const session = await auth.api.getSession({ headers: await headers() });
+  const session = await getServerSession();
   if (!session?.user?.id) {
     return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
   }
