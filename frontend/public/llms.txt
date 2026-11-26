@@ -7,7 +7,7 @@ Clipify can be used as a hosted web application, as a native iOS app, or self-ho
 ## Canonical website
 
 - [Clipify](https://www.Clipify.com/): Product overview, features, pricing, and hosted application access.
-- [GitHub repository](https://github.com/FujiwaraChoki/Clipify): Source code, setup instructions, architecture, license, and contribution history.
+- [GitHub repository](https://github.com/GururajBhadane2/clipify): Source code, setup instructions, architecture, license, and contribution history.
 - [Clipify for iOS](https://apps.apple.com/us/app/Clipify/id6784760040): Native iPhone app on the App Store, backed by the hosted service.
 
 ## Product pages
@@ -50,6 +50,6 @@ Clipify can be used as a hosted web application, as a native iOS app, or self-ho
 
 - Name: Clipify Team
 - Website: https://www.Clipify.com/
-- Source: https://github.com/FujiwaraChoki/Clipify
+- Source: https://github.com/GururajBhadane2/clipify
 - Contact: support@Clipify.com
 - Last reviewed: 2026-10-05

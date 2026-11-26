@@ -20,7 +20,7 @@ activated users (people who export a clip), not just visits.
 | Self-hosting guide | `https://www.Clipify.com/blog/self-host-Clipify-docker` | r/selfhosted, developer communities |
 | Clipify vs OpusClip | `https://www.Clipify.com/blog/Clipify-vs-opusclip` | "OpusClip alternative" threads and questions |
 | Open-source clipper | `https://www.Clipify.com/open-source-video-clipper` | Open-source communities |
-| GitHub | `https://github.com/FujiwaraChoki/Clipify` | Hacker News, developer audiences |
+| GitHub | `https://github.com/GururajBhadane2/clipify` | Hacker News, developer audiences |
 
 **Visual assets in the repo**
 
@@ -114,7 +114,7 @@ posting, and reply to comments for the first few hours.
 > Stack: Next.js, FastAPI, ARQ workers on Redis, Postgres, FFmpeg.
 > There's a paid hosted version for people who don't want to run it.
 >
-> Repo: https://github.com/FujiwaraChoki/Clipify
+> Repo: https://github.com/GururajBhadane2/clipify
 > Demo: https://www.Clipify.com/demo
 >
 > I'd love feedback on clip selection quality and the self-hosting experience.

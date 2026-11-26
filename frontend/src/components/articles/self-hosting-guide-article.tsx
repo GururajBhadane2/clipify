@@ -77,8 +77,8 @@ export async function SelfHostingGuideArticle({ post }: { post: BlogPost }) {
       <h2 id="install">{t(`${slug}.install.heading`)}</h2>
       <h3>{t(`${slug}.install.clone`)}</h3>
       <CodeBlock label={t(`${slug}.install.labelTerminal`)}>{`
-git clone https://github.com/FujiwaraChoki/Clipify.git
-cd Clipify
+git clone https://github.com/GururajBhadane2/clipify.git
+cd clipify
 cp .env.example .env
 `}</CodeBlock>
       <h3>{t.rich(`${slug}.install.providersHeading`, { code })}</h3>

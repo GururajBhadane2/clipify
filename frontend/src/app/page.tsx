@@ -51,7 +51,7 @@ export default async function HomePage() {
       legalName: COMPANY_NAME,
       url: siteUrl,
       logo: `${siteUrl}/logo.png`,
-      sameAs: ["https://github.com/FujiwaraChoki/Clipify", APP_STORE_URL],
+      sameAs: ["https://github.com/GururajBhadane2/clipify"],
     },
     {
       "@context": "https://schema.org",

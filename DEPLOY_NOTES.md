@@ -2,7 +2,7 @@
 
 ## Completed from this session
 
-- Vercel project identified: `fujiwarachokis-projects/Clipify`
+- Vercel project identified: `Clipify`
 - Vercel production URL: `https://www.Clipify.com`
 - Vercel root directory: `frontend`
 - Production env var added in Vercel:
